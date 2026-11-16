@@ -1,0 +1,17 @@
+specVersion: "1"
+id: lax-161794
+leanVersion: "v4.33.0"
+mathlibVersion: "db584cd6d46c92f209a44c0f1c829460d327499d"
+title: "C19 isotropic symbol and quartic finite-spacing error"
+authors:
+  - name: "G. D. Partin"
+    github: "gpartin"
+bibEntries:
+  - |
+    @software{partin2026kleingordon,
+      author = {Partin, G. D.},
+      title = {LeanKleinGordonDerivation},
+      year = {2026},
+      doi = {10.5281/zenodo.24287570},
+      url = {https://github.com/gpartin/LeanKleinGordonDerivation}
+    }

@@ -1,0 +1,1 @@
+import Lax161794Proofs.C19IsotropicSymbol
